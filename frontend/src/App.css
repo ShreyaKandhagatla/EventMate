@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+h2 { color: #444; margin-top: 20px; }
+h3 { margin: 5px 0; }
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background-color: #da65d6;
+  color: white;
+  font-weight: bold;
+}
+
+button:hover { background-color: #439b48; }
+
+div[style*="border: 1px solid"] {
+  background-color: #fafafa;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+button + button {
+  background-color: #f44336;
+}
+button + button:hover { background-color: #da190b; }

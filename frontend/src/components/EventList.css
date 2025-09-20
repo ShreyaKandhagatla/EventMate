@@ -1,0 +1,88 @@
+.event-list {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.event-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Edit form inputs */
+.edit-form input {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* Buttons container */
+.button-group {
+  margin-top: 12px;
+}
+
+/* General button styles */
+button {
+  padding: 10px 16px;
+  margin-right: 10px; 
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* Book Tickets */
+.book-btn {
+  background-color: rgb(214, 109, 237);
+  color: white;
+}
+.book-btn:hover {
+  background-color: #37043e;
+}
+
+/* Edit */
+.edit-btn {
+  background-color: #007bff;
+  color: white;
+}
+.edit-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Delete */
+.delete-btn {
+  background-color: #e3505f;
+  color: white;
+}
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+/* Save + Cancel */
+.save-btn {
+  background-color: #17a2b8;
+  color: white;
+}
+.save-btn:hover {
+  background-color: #117a8b;
+}
+
+.cancel-btn {
+  background-color: #6c757d;
+  color: white;
+}
+.cancel-btn:hover {
+  background-color: #565e64;
+}
